@@ -34,6 +34,14 @@ HexSuture records Microsoft Defender findings and checks which files can be rest
 
 [![Backup verification in HexSuture. The original backup verifies all 20 files. The altered backup verifies 19 and withholds report-04.txt after a SHA-256 mismatch.](assets/hexsuture-restore.png)](https://izhechev.github.io/HexSuture/)
 
+### Model Reality Check
+
+Describe a task to find AI models that meet its requirements. Compare free and paid options by estimated API cost, listed capabilities, and published benchmark scores.
+
+[Try the live app](https://model-reality-check.pages.dev/) · [Model Reality Check source code](https://github.com/izhechev/model-reality-check)
+
+[![A Blender task compared across Claude Fable, Gemini Neon, and Claude Opus, with a separate breakdown of the top free and paid picks.](https://raw.githubusercontent.com/izhechev/model-reality-check/main/docs/model-reality-check.png)](https://model-reality-check.pages.dev/)
+
 ## More projects
 
 ### Robotics and embedded systems
