@@ -38,7 +38,9 @@ HexSuture records Microsoft Defender findings and checks which files can be rest
 
 Describe a task to find AI models that meet its requirements. Compare free and paid options by estimated API cost, listed capabilities, and published benchmark scores.
 
-[Try the live app](https://model-reality-check.pages.dev/) · [Model Reality Check source code](https://github.com/izhechev/model-reality-check)
+Try the terminal version to see up to 10 matches by default, with a reason for each ranking and links to pricing and published benchmarks.
+
+[Try the live app](https://model-reality-check.pages.dev/) · [Terminal demo and setup](https://github.com/izhechev/model-reality-check#compare-models-in-the-terminal) · [Download the source ZIP](https://github.com/izhechev/model-reality-check/archive/refs/heads/main.zip)
 
 [![A Blender task compared across Claude Fable, Gemini Neon, and Claude Opus, with a separate breakdown of the top free and paid picks.](https://raw.githubusercontent.com/izhechev/model-reality-check/main/docs/model-reality-check.png)](https://model-reality-check.pages.dev/)
 
