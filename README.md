@@ -44,6 +44,8 @@ Try the terminal version to see up to 10 matches by default, with a reason for e
 
 [![A Blender task compared across Claude Fable, Gemini Neon, and Claude Opus, with a separate breakdown of the top free and paid picks.](https://raw.githubusercontent.com/izhechev/model-reality-check/main/docs/model-reality-check.png)](https://model-reality-check.pages.dev/)
 
+[![Model Reality Check terminal output showing free model rankings, LiveCodeBench scores, and source links.](https://raw.githubusercontent.com/izhechev/model-reality-check/main/docs/model-reality-check-terminal.png)](https://github.com/izhechev/model-reality-check#compare-models-in-the-terminal)
+
 ## More projects
 
 ### Robotics and embedded systems
