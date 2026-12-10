@@ -1,6 +1,6 @@
 <h1>Iskren Zhechev</h1>
 
-<p>ICT student and developer in Vienna, focused on full-stack web apps, AI integrations, automation, and cybersecurity.</p>
+<p>ICT student and developer in Vienna, focused on full-stack web apps, AI integrations, automation, cybersecurity, embedded systems, and IoT.</p>
 
 <p><a href="https://www.linkedin.com/in/iskren-zhechev-70bb66199/">LinkedIn</a> | <a href="mailto:iskren.zhechev@gmail.com">Email</a></p>
 
@@ -46,15 +46,43 @@ A production-style roofing company website with service pages, pricing, contact 
 
 Next.js, TypeScript, Tailwind CSS, Resend, Cloudflare Workers
 
+## Embedded systems and IoT
+
+### [AdaptSort Robot Arm](https://github.com/izhechev/adaptsort-robot-arm)
+
+[![AdaptSort Robot Arm preview](https://opengraph.githubassets.com/1/izhechev/adaptsort-robot-arm)](https://github.com/izhechev/adaptsort-robot-arm)
+
+A computer-vision sorting system that controls a robot arm and reports results to a web dashboard.
+
+Computer vision, robotics, C++, Python, web dashboards
+
+### [STM32 Robot Swarm](https://github.com/izhechev/stm32-robot-swarm)
+
+[![STM32 Robot Swarm preview](https://opengraph.githubassets.com/1/izhechev/stm32-robot-swarm)](https://github.com/izhechev/stm32-robot-swarm)
+
+A group of STM32 robots that use ultrasonic sensors, avoid obstacles, and report telemetry to Node-RED through MQTT.
+
+STM32, C, embedded systems, ultrasonic sensors, MQTT, Node-RED
+
+### [Smart Medicine Plate](https://github.com/izhechev/smart-medicine-plate)
+
+[![Smart Medicine Plate preview](https://opengraph.githubassets.com/1/izhechev/smart-medicine-plate)](https://github.com/izhechev/smart-medicine-plate)
+
+An ESP32 sensor platform that collects readings and sends them to connected software.
+
+ESP32, embedded sensors, IoT, C++, data communication
+
 ## What I can build
 
 - Next.js and TypeScript features
 - API integrations and AI workflows
 - Python scripts and data processing
 - Debugging and small automation tools
+- Embedded and IoT prototypes
+- MQTT and Node-RED integrations
 - Technical setup guides
 - Security-focused prototypes
 
 ## Tools
 
-Python, TypeScript, JavaScript, C, C++, C#, Next.js, React, Node.js, Docker, Terraform, Supabase, Cloudflare, Azure
+Python, TypeScript, JavaScript, C, C++, C#, Next.js, React, Node.js, Docker, Terraform, Supabase, Cloudflare, Azure, STM32, ESP32, ROS 2, MQTT, Node-RED
