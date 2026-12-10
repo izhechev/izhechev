@@ -26,7 +26,7 @@ Next.js, TypeScript, Supabase, Gemini, Google Calendar, Vercel
 
 ### [Model Reality Check](https://github.com/izhechev/model-reality-check)
 
-[![Model Reality Check live comparison with an example task and results](./assets/project-previews/model-reality-check.jpg)](https://model-reality-check.pages.dev/)
+[![Model Reality Check live comparison with an example task and results](./assets/project-previews/model-reality-check-metro-046e15b3.jpg)](https://model-reality-check.pages.dev/)
 
 An AI model comparison tool that matches tasks to model capabilities, prices, limits, and published benchmark evidence.
 
@@ -36,7 +36,7 @@ TypeScript, Node.js, Cloudflare Workers, OpenRouter, Vercel AI Gateway, Hugging 
 
 ### [HexSuture](https://github.com/izhechev/HexSuture)
 
-[![HexSuture live walkthrough showing successful backup verification](./assets/project-previews/hexsuture.jpg)](https://izhechev.github.io/HexSuture/)
+[![HexSuture live walkthrough showing successful backup verification](./assets/project-previews/hexsuture-replay-724fb6cb.jpg)](https://izhechev.github.io/HexSuture/)
 
 A cybersecurity demo that records Microsoft Defender findings and checks whether backup files can be restored safely.
 
