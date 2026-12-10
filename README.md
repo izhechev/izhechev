@@ -1,6 +1,14 @@
-<h1>Iskren Zhechev</h1>
+# ![Iskren Zhechev](./banner.png)
 
-<p>ICT student and developer in Vienna, focused on full-stack web apps, AI integrations, automation, cybersecurity, embedded systems, and IoT.</p>
+**ICT student & developer · Vienna, Austria**
+
+**Web & AI**  
+Full-stack web apps · AI integrations · Automation
+
+**Systems & security**  
+Cybersecurity · Embedded systems · IoT
+
+[Browse my GitHub repositories ↗](https://github.com/izhechev?tab=repositories)
 
 <p><a href="https://www.linkedin.com/in/iskren-zhechev-70bb66199/">LinkedIn</a> | <a href="mailto:iskren.zhechev@gmail.com">Email</a></p>
 
