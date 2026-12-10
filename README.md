@@ -1,76 +1,44 @@
-<h1>
-  <a href="https://github.com/izhechev/stm32-robot-swarm">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-swarm-loop-still.jpg">
-      <img src="assets/profile-swarm-loop.gif" alt="Iskren Zhechev, software and embedded systems. Open the STM32 Robot Swarm project.">
-    </picture>
-  </a>
-</h1>
+<h1>Iskren Zhechev</h1>
 
-I build software and embedded systems. I study ICT at Fontys and am currently on exchange at UAS Technikum Wien in Vienna. My favourite projects let you see code doing something in the physical world, like a robot sorting objects or a webcam turning pieces of paper into buildings.
+<p>ICT student and developer in Vienna, focused on full-stack web apps, AI integrations, automation, and cybersecurity.</p>
 
-[Projects you can try](#projects-you-can-try) · [More projects](#more-projects) · [LinkedIn](https://www.linkedin.com/in/iskren-zhechev-70bb66199/)
+<p><a href="https://www.linkedin.com/in/iskren-zhechev-70bb66199/">LinkedIn</a> · <a href="mailto:iskren.zhechev@gmail.com">Email</a></p>
 
-## Projects you can try
+## Selected projects
 
-### DeskWorld
+### [LoadLight](https://github.com/izhechev/loadlight) · [Live app](https://loadlight.vercel.app/)
 
-Repair roads and get the neighbours home before a storm hits. Build with a mouse or use coloured paper and a webcam. The city and camera processing run in your browser.
+A task-planning app that turns plain-language notes into tasks, estimates workload, and helps users plan deadlines.
 
-<a href="https://izhechev.github.io/deskworld/"><img src="assets/play-deskworld.png" width="178" alt="Play DeskWorld"></a>
+**Next.js · TypeScript · Supabase · Gemini · Google Calendar · Vercel**
 
-[DeskWorld source code](https://github.com/izhechev/deskworld)
+### [Model Reality Check](https://github.com/izhechev/model-reality-check) · [Live app](https://model-reality-check.pages.dev/)
 
-[![Little Sunday, a DeskWorld neighbourhood with all eight homes connected by roads.](assets/deskworld-neighbourhood.png)](https://izhechev.github.io/deskworld/)
+An AI model comparison tool that matches tasks to model capabilities, prices, limits, and published benchmark evidence.
 
-### HexSuture
+**TypeScript · Node.js · Cloudflare Workers · OpenRouter · Vercel AI Gateway · Hugging Face**
 
-HexSuture records Microsoft Defender findings and checks which files can be restored from a backup. The demo replays a synthetic Windows case from scan to recovery.
+### [HexSuture](https://github.com/izhechev/HexSuture) · [Live demo](https://izhechev.github.io/HexSuture/)
 
-<a href="https://izhechev.github.io/HexSuture/"><img src="assets/open-hexsuture.png" width="178" alt="Open the HexSuture demo"></a>
-<a href="https://izhechev.github.io/HexSuture/#video"><img src="assets/watch-walkthrough.png" width="215" alt="Watch the 36-second HexSuture walkthrough"></a>
+A cybersecurity demo that records Microsoft Defender findings and checks whether backup files can be restored safely.
 
-[HexSuture source code](https://github.com/izhechev/HexSuture)
+**Security workflows · SHA-256 verification · Windows recovery · TypeScript**
 
-[![Backup verification in HexSuture. The original backup verifies all 20 files. The altered backup verifies 19 and withholds report-04.txt after a SHA-256 mismatch.](assets/hexsuture-restore.png)](https://izhechev.github.io/HexSuture/)
+### [Greenhouse Agro website](https://github.com/izhechev/greenhouse-agro-site) · [Live site](https://greenhouse-agro-site.vercel.app/)
 
-### Model Reality Check
+A production-style roofing company website with service pages, pricing, contact forms, SEO metadata, image optimization, and Cloudflare deployment.
 
-Describe a task to find AI models that meet its requirements. Compare free and paid options by estimated API cost, listed capabilities, and published benchmark scores.
+**Next.js · TypeScript · Tailwind CSS · Resend · Cloudflare Workers**
 
-Try the terminal version to see up to 10 matches by default, with a reason for each ranking and links to pricing and published benchmarks.
+## What I can build
 
-[Try the live app](https://model-reality-check.pages.dev/) · [Terminal demo and setup](https://github.com/izhechev/model-reality-check#compare-models-in-the-terminal) · [Download the source ZIP](https://github.com/izhechev/model-reality-check/archive/refs/heads/main.zip)
+- Next.js and TypeScript features
+- API integrations and AI workflows
+- Python scripts and data processing
+- Debugging and small automation tools
+- Technical setup guides
+- Security-focused prototypes
 
-[![A Blender task compared across Claude Fable, Gemini Neon, and Claude Opus, with a separate breakdown of the top free and paid picks.](https://raw.githubusercontent.com/izhechev/model-reality-check/main/docs/model-reality-check.png)](https://model-reality-check.pages.dev/)
+## Tools
 
-[![Model Reality Check terminal output showing free model rankings, LiveCodeBench scores, and source links.](https://raw.githubusercontent.com/izhechev/model-reality-check/main/docs/model-reality-check-terminal.png)](https://github.com/izhechev/model-reality-check#compare-models-in-the-terminal)
-
-## More projects
-
-### Robotics and embedded systems
-
-- **[AdaptSort Robot Arm](https://github.com/izhechev/adaptsort-robot-arm)** uses computer vision to sort objects with a robot arm and log them to a web dashboard. Built with an Erasmus+ team.
-- **[STM32 Robot Swarm](https://github.com/izhechev/stm32-robot-swarm)** uses ultrasonic sensors to avoid obstacles and reports to a Node-RED dashboard over MQTT.
-- **[Smart Medicine Plate](https://github.com/izhechev/smart-medicine-plate)** sends readings from an ESP32 sensor plate. Built with Ericsson and Fontys.
-- **[3D Printer Component Tester](https://github.com/izhechev/3d-printer-component-tester)** uses a C# desktop app and C++ firmware to test printer movement, heating and enclosure controls separately.
-
-### Apps and integrations
-
-- **[LoadLight](https://github.com/izhechev/loadlight)** turns plain-language notes into tasks and helps you see what you’ve already taken on. [Open the app](https://loadlight.vercel.app/).
-- **[Canvas MCP for Microsoft Teams](https://github.com/izhechev/canvas-mcp-teams)** brings Canvas grades, announcements and assignment feedback into Teams. Built with a team.
-
-<details>
-<summary>Other projects</summary>
-
-- [Greenhouse Agro Roofing Site](https://github.com/izhechev/greenhouse-agro-site) · [Live site](https://greenhouse-agro-site.vercel.app/)
-- [CryptoBot Paper Trading](https://github.com/izhechev/cryptobot-paper-trading) · Market scanning and simulated trade tracking
-- [CryptoAdvisor LLM](https://github.com/izhechev/crypto-advisor-llm) · Market research and Telegram alerts
-
-</details>
-
-## Tools I use
-
-**Languages** · C, C++, C#, Python, TypeScript
-
-**Tools and platforms** · ROS 2, STM32, ESP32, MQTT, Docker
+Python · TypeScript · JavaScript · C/C++ · C# · Next.js · React · Node.js · Docker · Terraform · Supabase · Cloudflare · Azure
