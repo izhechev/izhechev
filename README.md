@@ -46,7 +46,7 @@ Security workflows, SHA-256 verification, Windows recovery, TypeScript
 
 ### [Greenhouse Agro website](https://github.com/izhechev/greenhouse-agro-site)
 
-[![Greenhouse Agro project gallery with photos of a roof renovation](./assets/project-previews/greenhouse-agro.jpg)](https://greenhouse-agro-site.vercel.app/obekti)
+[![Greenhouse Agro homepage with an interactive 3D roof model](./assets/project-previews/greenhouse-agro.jpg)](https://greenhouse-agro-site.vercel.app/)
 
 A production-style roofing company website with service pages, pricing, contact forms, SEO metadata, image optimization, and Cloudflare deployment.
 
