@@ -16,7 +16,7 @@ Cybersecurity · Embedded systems · IoT
 
 ### [LoadLight](https://github.com/izhechev/loadlight)
 
-[![LoadLight project preview](https://opengraph.githubassets.com/1/izhechev/loadlight)](https://loadlight.vercel.app/)
+[![LoadLight homepage and example task plan](./assets/project-previews/loadlight.jpg)](https://loadlight.vercel.app/)
 
 A task-planning app that turns plain-language notes into tasks, estimates workload, and helps users plan deadlines.
 
@@ -26,7 +26,7 @@ Next.js, TypeScript, Supabase, Gemini, Google Calendar, Vercel
 
 ### [Model Reality Check](https://github.com/izhechev/model-reality-check)
 
-[![Model Reality Check comparison](https://raw.githubusercontent.com/izhechev/model-reality-check/main/docs/model-reality-check.png)](https://model-reality-check.pages.dev/)
+[![Model Reality Check live comparison with an example task and results](./assets/project-previews/model-reality-check.jpg)](https://model-reality-check.pages.dev/)
 
 An AI model comparison tool that matches tasks to model capabilities, prices, limits, and published benchmark evidence.
 
@@ -36,7 +36,7 @@ TypeScript, Node.js, Cloudflare Workers, OpenRouter, Vercel AI Gateway, Hugging 
 
 ### [HexSuture](https://github.com/izhechev/HexSuture)
 
-[![HexSuture backup verification](https://raw.githubusercontent.com/izhechev/izhechev/main/assets/hexsuture-restore.png)](https://izhechev.github.io/HexSuture/)
+[![HexSuture live walkthrough showing successful backup verification](./assets/project-previews/hexsuture.jpg)](https://izhechev.github.io/HexSuture/)
 
 A cybersecurity demo that records Microsoft Defender findings and checks whether backup files can be restored safely.
 
@@ -46,7 +46,7 @@ Security workflows, SHA-256 verification, Windows recovery, TypeScript
 
 ### [Greenhouse Agro website](https://github.com/izhechev/greenhouse-agro-site)
 
-[![Greenhouse Agro website preview](https://opengraph.githubassets.com/1/izhechev/greenhouse-agro-site)](https://greenhouse-agro-site.vercel.app/)
+[![Greenhouse Agro project gallery with photos of a roof renovation](./assets/project-previews/greenhouse-agro.jpg)](https://greenhouse-agro-site.vercel.app/obekti)
 
 A production-style roofing company website with service pages, pricing, contact forms, SEO metadata, image optimization, and Cloudflare deployment.
 
@@ -56,9 +56,11 @@ Next.js, TypeScript, Tailwind CSS, Resend, Cloudflare Workers
 
 ## Embedded systems and IoT
 
+*Blender illustrations based on the project hardware.*
+
 ### [AdaptSort Robot Arm](https://github.com/izhechev/adaptsort-robot-arm)
 
-[![AdaptSort Robot Arm preview](https://opengraph.githubassets.com/1/izhechev/adaptsort-robot-arm)](https://github.com/izhechev/adaptsort-robot-arm)
+[![Blender illustration of the AdaptSort robot arm, vision camera and sorting trays](./assets/project-previews/adaptsort-robot-arm.jpg)](https://github.com/izhechev/adaptsort-robot-arm)
 
 A computer-vision sorting system that controls a robot arm and reports results to a web dashboard.
 
@@ -66,7 +68,7 @@ Computer vision, robotics, C++, Python, web dashboards
 
 ### [STM32 Robot Swarm](https://github.com/izhechev/stm32-robot-swarm)
 
-[![STM32 Robot Swarm preview](https://opengraph.githubassets.com/1/izhechev/stm32-robot-swarm)](https://github.com/izhechev/stm32-robot-swarm)
+[![Blender illustration of three STM32 robots with ultrasonic sensors in an obstacle course](./assets/project-previews/stm32-robot-swarm.jpg)](https://github.com/izhechev/stm32-robot-swarm)
 
 A group of STM32 robots that use ultrasonic sensors, avoid obstacles, and report telemetry to Node-RED through MQTT.
 
@@ -74,7 +76,7 @@ STM32, C, embedded systems, ultrasonic sensors, MQTT, Node-RED
 
 ### [Smart Medicine Plate](https://github.com/izhechev/smart-medicine-plate)
 
-[![Smart Medicine Plate preview](https://opengraph.githubassets.com/1/izhechev/smart-medicine-plate)](https://github.com/izhechev/smart-medicine-plate)
+[![Blender illustration of the Smart Medicine Plate PCB with an ESP32 and sensor modules](./assets/project-previews/smart-medicine-plate.jpg)](https://github.com/izhechev/smart-medicine-plate)
 
 An ESP32 sensor platform that collects readings and sends them to connected software.
 
