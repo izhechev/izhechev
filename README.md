@@ -36,7 +36,7 @@ TypeScript, Node.js, Cloudflare Workers, OpenRouter, Vercel AI Gateway, Hugging 
 
 ### [HexSuture](https://github.com/izhechev/HexSuture)
 
-[![HexSuture live walkthrough showing successful backup verification](./assets/project-previews/hexsuture-replay-724fb6cb.jpg)](https://izhechev.github.io/HexSuture/)
+[![HexSuture dark Aero walkthrough showing an altered backup with 19 of 20 files verified](./assets/project-previews/hexsuture-dark-aero-6f67ed30.jpg)](https://izhechev.github.io/HexSuture/)
 
 A cybersecurity demo that records Microsoft Defender findings and checks whether backup files can be restored safely.
 
