@@ -34,15 +34,13 @@ An AI model comparison tool that matches tasks to model capabilities, prices, li
 
 TypeScript, Node.js, Cloudflare Workers, OpenRouter, Vercel AI Gateway, Hugging Face
 
-### [HexSuture](https://github.com/izhechev/HexSuture)
+### [Canvas MCP for Teams](https://github.com/izhechev/canvas-mcp-teams)
 
-[![HexSuture dark Aero walkthrough showing an altered backup with 19 of 20 files verified](./assets/project-previews/hexsuture-dark-aero-6f67ed30.jpg)](https://izhechev.github.io/HexSuture/)
+[![Diagram of a student question going from Microsoft Teams through GPT-5 and the MCP server to Canvas LMS](./assets/project-previews/canvas-mcp-teams.jpg)](https://github.com/izhechev/canvas-mcp-teams)
 
-A cybersecurity demo that records Microsoft Defender findings and checks whether backup files can be restored safely.
+A NestJS backend for a Microsoft Teams assistant that retrieves grades, announcements and feedback from Canvas LMS through MCP.
 
-[Open the live demo](https://izhechev.github.io/HexSuture/)
-
-Security workflows, SHA-256 verification, Windows recovery, TypeScript
+NestJS, TypeScript, MCP, PostgreSQL, Docker, Kubernetes, GitHub Actions, Azure
 
 ### [Greenhouse Agro website](https://github.com/izhechev/greenhouse-agro-site)
 
